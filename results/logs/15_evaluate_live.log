@@ -1,0 +1,6 @@
+time="2026-12-24T13:40:24-08:00" level=warning msg="No services to build"
+time="2026-12-24T13:40:25-08:00" level=warning msg="No services to build"
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/24 21:40:31 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-24 21:41:16,393 evaluate-live | live accuracy: AUC 0.7566, log loss 0.2227 on 20380 rows

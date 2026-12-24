@@ -1,0 +1,11 @@
+{
+  "seconds": 40,
+  "clients": 8,
+  "requests_ok": 33547,
+  "requests_failed": 0,
+  "failures": {},
+  "scorers_seen": 3,
+  "scorers_at_start": 2,
+  "fewest_scorers_in_a_second": 1,
+  "scorers_at_end": 2
+}

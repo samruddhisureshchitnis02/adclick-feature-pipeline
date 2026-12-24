@@ -1,0 +1,49 @@
+{
+  "psi_limit": 0.2,
+  "features_checked": 17,
+  "over_plain_limit": 8,
+  "alerts": 3,
+  "drifted": [
+    "user_imps_1h",
+    "user_ctr_1h",
+    "user_imps_24h"
+  ],
+  "psi_live": {
+    "user_imps_5m": 0.04184050826329434,
+    "user_clicks_5m": 0.005850657632175979,
+    "user_imps_1h": 0.5256774273136696,
+    "user_clicks_1h": 0.0755310558854858,
+    "user_imps_24h": 0.24819768877423798,
+    "user_clicks_24h": 0.07558226282899123,
+    "user_ctr_1h": 0.3094514110081715,
+    "user_ctr_24h": 0.1178091080525245,
+    "user_secs_since_click": 0.06766089253569826,
+    "ad_ctr_1h": 0.09255808535901651,
+    "ad_ctr_24h": 0.044263168055681944,
+    "campaign_ctr_1h": 0.3522032908844772,
+    "campaign_ctr_24h": 0.14162392705599455,
+    "publisher_ctr_1h": 1.4459174199284337,
+    "publisher_ctr_24h": 0.272342518033211,
+    "device_ctr_1h": 4.936069908813529,
+    "device_ctr_24h": 3.9235077920291737
+  },
+  "psi_normal_history_max": {
+    "user_imps_5m": 0.022100948567414673,
+    "user_clicks_5m": 0.060847887737413175,
+    "user_imps_1h": 0.030267107560700095,
+    "user_clicks_1h": 0.08908371265045034,
+    "user_imps_24h": 0.03656095986300844,
+    "user_clicks_24h": 0.043182647246241726,
+    "user_ctr_1h": 0.08433110651777202,
+    "user_ctr_24h": 0.07426388450860681,
+    "user_secs_since_click": 0.08617968595390581,
+    "ad_ctr_1h": 0.20596081220726434,
+    "ad_ctr_24h": 0.13208438943787032,
+    "campaign_ctr_1h": 0.7886152887964948,
+    "campaign_ctr_24h": 0.5486989329158374,
+    "publisher_ctr_1h": 1.4618135128960237,
+    "publisher_ctr_24h": 1.1181130606852556,
+    "device_ctr_1h": 6.586756058730561,
+    "device_ctr_24h": 5.401762371547166
+  }
+}

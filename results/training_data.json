@@ -1,0 +1,7 @@
+{
+  "rows": 2239304,
+  "ctr": 0.07639159310214245,
+  "label_window_s": 300,
+  "feature_lag_s": 5,
+  "spark_seconds": 98.8
+}

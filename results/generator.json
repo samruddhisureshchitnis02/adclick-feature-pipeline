@@ -1,0 +1,14 @@
+{
+  "seconds": 720.0,
+  "target_events_per_s": 2000.0,
+  "events_sent": 1478439,
+  "by_topic": {
+    "bids": 963519,
+    "impressions": 482415,
+    "clicks": 32505
+  },
+  "events_per_s": 2053.342260363601,
+  "delivery_failures": 0,
+  "max_seconds_behind_schedule": 0.159,
+  "started_ms": 1798147678395
+}

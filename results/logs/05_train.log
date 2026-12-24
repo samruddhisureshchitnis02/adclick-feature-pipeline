@@ -1,0 +1,5 @@
+time="2026-12-24T13:19:43-08:00" level=warning msg="No services to build"
+time="2026-12-24T13:19:43-08:00" level=warning msg="No services to build"
+2026-12-24 21:19:58,578 train | rows: train 1545103, val 242258, test 448364
+2026-12-24 21:20:33,412 train | deep model: AUC 0.7729, log loss 0.2314
+2026-12-24 21:20:57,587 train | logistic regression: AUC 0.7714, log loss 0.2320

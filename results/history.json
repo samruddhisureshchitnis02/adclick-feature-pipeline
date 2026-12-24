@@ -1,0 +1,14 @@
+{
+  "profile": "full",
+  "seed": 42,
+  "start_s": 1797628649.0,
+  "end_s": 1798147049.0,
+  "days": 6,
+  "rows": {
+    "bids": 5381321,
+    "impressions": 2689961,
+    "clicks": 207816
+  },
+  "raw_ctr": 0.07725613865777237,
+  "seconds": 26.8
+}

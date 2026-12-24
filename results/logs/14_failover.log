@@ -1,0 +1,26 @@
+time="2026-12-24T13:36:55-08:00" level=warning msg="No services to build"
+time="2026-12-24T13:36:55-08:00" level=warning msg="No services to build"
+time="2026-12-24T13:36:57-08:00" level=warning msg="No services to build"
+time="2026-12-24T13:36:57-08:00" level=warning msg="No services to build"
+time="2026-12-24T13:36:57-08:00" level=warning msg="No services to build"
+time="2026-12-24T13:36:57-08:00" level=warning msg="No services to build"
+
+time="2026-12-24T13:36:59-08:00" level=warning msg="No services to build"
+time="2026-12-24T13:36:59-08:00" level=warning msg="No services to build"
+
+time="2026-12-24T13:37:00-08:00" level=warning msg="No services to build"
+time="2026-12-24T13:37:00-08:00" level=warning msg="No services to build"
+
+time="2026-12-24T13:37:02-08:00" level=warning msg="No services to build"
+time="2026-12-24T13:37:02-08:00" level=warning msg="No services to build"
+
+time="2026-12-24T13:37:04-08:00" level=warning msg="No services to build"
+time="2026-12-24T13:37:04-08:00" level=warning msg="No services to build"
+
+time="2026-12-24T13:37:06-08:00" level=warning msg="No services to build"
+time="2026-12-24T13:37:06-08:00" level=warning msg="No services to build"
+killing scorer 2ef58452972b
+2ef58452972ba9f657da5cfa4c3f6f604c3bce1e832b36bc3a519ce421aca61c
+starting a replacement
+time="2026-12-24T13:37:18-08:00" level=warning msg="No services to build"
+2026-12-24 21:37:46,721 failover | failover: {'seconds': 40, 'clients': 8, 'requests_ok': 33547, 'requests_failed': 0, 'failures': Counter(), 'scorers_seen': 3, 'scorers_at_start': 2, 'fewest_scorers_in_a_second': 1, 'scorers_at_end': 2}

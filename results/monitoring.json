@@ -1,0 +1,43 @@
+{
+  "freshness_s": {
+    "p50": 3.958,
+    "p95": 6.764649999999965,
+    "p99": 12.344,
+    "max": 40.369,
+    "mean": 4.191561718308219,
+    "updates": 481008
+  },
+  "kafka_events_per_s": {
+    "mean": 2052.687412587413,
+    "min": 1919.2,
+    "target": 2000.0
+  },
+  "spark": {
+    "batches": 144,
+    "rows_read": 1478439,
+    "rows_per_s_capacity_median": 7924.94497432135,
+    "batch_ms_median": 1272.5,
+    "batch_ms_p95": 2563.899999999999,
+    "late_rows_dropped": 772
+  },
+  "generator": {
+    "seconds": 720.0,
+    "target_events_per_s": 2000.0,
+    "events_sent": 1478439,
+    "by_topic": {
+      "bids": 963519,
+      "impressions": 482415,
+      "clicks": 32505
+    },
+    "events_per_s": 2053.342260363601,
+    "delivery_failures": 0,
+    "max_seconds_behind_schedule": 0.159,
+    "started_ms": 1798147678395
+  },
+  "alerts": {
+    "total": 3,
+    "freshness": 0,
+    "throughput": 0,
+    "drift": 3
+  }
+}

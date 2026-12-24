@@ -1,0 +1,3 @@
+{"elapsed_s": null, "alert": "drift: user_imps_1h PSI 0.53, highest in normal history 0.03"}
+{"elapsed_s": null, "alert": "drift: user_ctr_1h PSI 0.31, highest in normal history 0.08"}
+{"elapsed_s": null, "alert": "drift: user_imps_24h PSI 0.25, highest in normal history 0.04"}

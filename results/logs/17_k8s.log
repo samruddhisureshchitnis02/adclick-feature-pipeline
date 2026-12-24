@@ -1,0 +1,60 @@
+Creating cluster "adclick" ...
+ • Ensuring node image (kindest/node:v1.31.4) 🖼  ...
+ ✓ Ensuring node image (kindest/node:v1.31.4) 🖼
+ • Preparing nodes 📦   ...
+ ✓ Preparing nodes 📦 
+ • Writing configuration 📜  ...
+ ✓ Writing configuration 📜
+ • Starting control-plane 🕹️  ...
+ ✓ Starting control-plane 🕹️
+ • Installing CNI 🔌  ...
+ ✓ Installing CNI 🔌
+ • Installing StorageClass 💾  ...
+ ✓ Installing StorageClass 💾
+ • Waiting ≤ 2m0s for control-plane = Ready ⏳  ...
+ ✓ Waiting ≤ 2m0s for control-plane = Ready ⏳
+ • Ready after 18s 💚
+Set kubectl context to "kind-adclick"
+You can now use your cluster with:
+
+kubectl cluster-info --context kind-adclick
+
+Have a question, bug, or feature request? Let us know! https://kind.sigs.k8s.io/#community 🙂
+Image: "adclick-app:local" with ID "sha256:f32826fdeaf8fbfb37fbb4c20c35099eab9e111ac8e5eae8933e2011912706d8" not yet present on node "adclick-control-plane", loading...
+namespace/adclick created
+deployment.apps/redis created
+service/redis created
+deployment.apps/kafka created
+service/kafka created
+configmap/ctr-model created
+Waiting for deployment "redis" rollout to finish: 0 of 1 updated replicas are available...
+deployment "redis" successfully rolled out
+Waiting for deployment "kafka" rollout to finish: 0 of 1 updated replicas are available...
+deployment "kafka" successfully rolled out
+configmap/gateway-conf created
+deployment.apps/scorer created
+service/scorer created
+deployment.apps/gateway created
+service/gateway created
+job.batch/event-generator created
+Waiting for deployment "scorer" rollout to finish: 0 of 2 updated replicas are available...
+Waiting for deployment "scorer" rollout to finish: 1 of 2 updated replicas are available...
+deployment "scorer" successfully rolled out
+Waiting for deployment "gateway" rollout to finish: 0 of 1 updated replicas are available...
+deployment "gateway" successfully rolled out
+job.batch/event-generator condition met
+2026-12-24 21:45:00,175 generator | done: {'seconds': 60.0, 'target_events_per_s': 500.0, 'events_sent': 31162, 'by_topic': {'bids': 20360, 'impressions': 10244, 'clicks': 558}, 'events_per_s': 519.3116831310708, 'delivery_failures': 0, 'max_seconds_behind_schedule': 0.0, 'started_ms': 1798148640168}
+NAME                      READY   STATUS      RESTARTS   AGE
+event-generator-cknz4     0/1     Completed   0          74s
+gateway-b6f4d6d78-cplsz   1/1     Running     0          74s
+kafka-76f5cb5754-47fn5    1/1     Running     0          100s
+redis-5b94ddbc55-7nqqt    1/1     Running     0          100s
+scorer-78d846f7cf-nsk2b   1/1     Running     0          74s
+scorer-78d846f7cf-x7xxg   1/1     Running     0          74s
+{
+  "cluster": "kind", "node_image": "kindest/node:v1.31.4", "scorer_pods_ready": 2,
+  "seconds_to_ready_and_generated": 193,
+  "generator_events_sent": 31162, "events_in_kafka": 31162, "scoring": {"requests": 200, "valid_responses": 200, "pods_used": 2, "busiest_pod_share": 0.505}
+}
+Deleting cluster "adclick" ...
+Deleted nodes: ["adclick-control-plane"]

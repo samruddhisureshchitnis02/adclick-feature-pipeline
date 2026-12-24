@@ -1,0 +1,7 @@
+time="2026-12-24T15:08:19-08:00" level=warning msg="No services to build"
+ Network adclick_default Creating 
+ Network adclick_default Created 
+time="2026-12-24T15:08:19-08:00" level=warning msg="No services to build"
+ Container adclick-app-run-8d6eb82f7eaa Creating 
+ Container adclick-app-run-8d6eb82f7eaa Created 
+2026-12-24 23:08:23,340 data-summary | devices [{'name': 'mobile', 'ctr': 0.08449374947015102, 'rows': 1332927}, {'name': 'desktop', 'ctr': 0.07050954029917705, 'rows': 570632}, {'name': 'tablet', 'ctr': 0.07697062674556479, 'rows': 177951}, {'name': 'ctv', 'ctr': 0.028568893620796735, 'rows': 157794}], since click [{'name': 'under 1 min', 'ctr': 0.21699906107535152, 'rows': 176798}, {'name': '1 to 5 min', 'ctr': 0.14865767281299377, 'rows': 274039}, {'name': '5 to 15 min', 'ctr': 0.07182204165294095, 'rows': 109284}, {'name': '15 to 60 min', 'ctr': 0.06541278742185613, 'rows': 37271}, {'name': '1 to 6 h', 'ctr': 0.07016210219218047, 'rows': 146019}, {'name': '6 to 24 h', 'ctr': 0.0654671486849524, 'rows': 301510}, {'name': 'no click in 24 h', 'ctr': 0.043277575116189695, 'rows': 1194383}]

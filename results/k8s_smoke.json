@@ -1,0 +1,5 @@
+{
+  "cluster": "kind", "node_image": "kindest/node:v1.31.4", "scorer_pods_ready": 2,
+  "seconds_to_ready_and_generated": 193,
+  "generator_events_sent": 31162, "events_in_kafka": 31162, "scoring": {"requests": 200, "valid_responses": 200, "pods_used": 2, "busiest_pod_share": 0.505}
+}

@@ -1,0 +1,29 @@
+[13:17:23] profile full
+[13:17:23] building images (slow the first time)
+[13:17:27] start  02_history
+[13:17:57] done   02_history in 30 s
+[13:17:57] start  03_training_data
+[13:19:43] done   03_training_data in 106 s
+[13:19:43] start  04_leakage_audit
+[13:19:43] start  05_train
+[13:19:52] done   04_leakage_audit in 9 s
+[13:21:02] done   05_train in 79 s
+[13:21:02] start  06_feature_impact
+[13:26:49] done   06_feature_impact in 347 s
+[13:26:49] starting kafka, redis, two scorers and the gateway
+[13:27:16] start  08_seed_online_store
+[13:27:35] done   08_seed_online_store in 19 s
+[13:27:37] start  09_stream_features
+[13:27:55] start  10_monitor
+[13:27:55] start  11_generate_live
+[13:28:55] start  12_shadow_score
+[13:34:39] done   12_shadow_score in 344 s
+[13:34:39] start  13_load_test
+[13:36:55] done   13_load_test in 136 s
+[13:36:55] start  14_failover
+[13:37:47] done   14_failover
+[13:39:59] done   11_generate_live in 724 s
+[13:40:01] done   10_monitor in 726 s
+[13:40:21] done   09_stream_features in 764 s
+[13:40:24] start  15_evaluate_live
+[13:41:22] done   15_evaluate_live in 58 s

@@ -1,0 +1,28 @@
+time="2026-12-24T13:27:55-08:00" level=warning msg="No services to build"
+time="2026-12-24T13:27:56-08:00" level=warning msg="No services to build"
+2026-12-24 21:27:58,482 generator | sending 2000 events/s for 720 s
+2026-12-24 21:28:28,398 generator | 30s: 61821 events sent, 2061/s
+2026-12-24 21:28:58,399 generator | 60s: 124249 events sent, 2071/s
+2026-12-24 21:29:28,398 generator | 90s: 187183 events sent, 2080/s
+2026-12-24 21:29:58,398 generator | 120s: 250059 events sent, 2084/s
+2026-12-24 21:30:28,398 generator | 150s: 313095 events sent, 2087/s
+2026-12-24 21:30:58,397 generator | 180s: 374865 events sent, 2083/s
+2026-12-24 21:31:28,397 generator | 210s: 436696 events sent, 2079/s
+2026-12-24 21:31:58,398 generator | 240s: 499034 events sent, 2079/s
+2026-12-24 21:32:28,401 generator | 270s: 561320 events sent, 2079/s
+2026-12-24 21:32:58,397 generator | 300s: 622348 events sent, 2074/s
+2026-12-24 21:33:28,398 generator | 330s: 683872 events sent, 2072/s
+2026-12-24 21:33:58,397 generator | 360s: 745192 events sent, 2070/s
+2026-12-24 21:34:28,398 generator | 390s: 806283 events sent, 2067/s
+2026-12-24 21:34:58,399 generator | 420s: 867511 events sent, 2065/s
+2026-12-24 21:35:28,398 generator | 450s: 928595 events sent, 2064/s
+2026-12-24 21:35:58,397 generator | 480s: 989550 events sent, 2062/s
+2026-12-24 21:36:28,397 generator | 510s: 1050700 events sent, 2060/s
+2026-12-24 21:36:58,399 generator | 540s: 1111621 events sent, 2059/s
+2026-12-24 21:37:28,400 generator | 570s: 1172629 events sent, 2057/s
+2026-12-24 21:37:58,398 generator | 600s: 1233690 events sent, 2056/s
+2026-12-24 21:38:28,397 generator | 630s: 1295541 events sent, 2056/s
+2026-12-24 21:38:58,397 generator | 660s: 1356432 events sent, 2055/s
+2026-12-24 21:39:28,398 generator | 690s: 1417667 events sent, 2055/s
+2026-12-24 21:39:58,398 generator | 720s: 1478439 events sent, 2053/s
+2026-12-24 21:39:58,428 generator | done: {'seconds': 720.0, 'target_events_per_s': 2000.0, 'events_sent': 1478439, 'by_topic': {'bids': 963519, 'impressions': 482415, 'clicks': 32505}, 'events_per_s': 2053.342260363601, 'delivery_failures': 0, 'max_seconds_behind_schedule': 0.159, 'started_ms': 1798147678395}
