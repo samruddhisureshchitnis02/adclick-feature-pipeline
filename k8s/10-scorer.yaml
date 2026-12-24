@@ -1,0 +1,35 @@
+# The trained model is mounted from the ConfigMap "ctr-model" (see scripts/k8s_smoke.sh).
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: scorer, namespace: adclick}
+spec:
+  replicas: 2
+  selector: {matchLabels: {app: scorer}}
+  template:
+    metadata: {labels: {app: scorer}}
+    spec:
+      securityContext: {runAsNonRoot: true, runAsUser: 10001}
+      containers:
+        - name: scorer
+          image: adclick-app:local
+          imagePullPolicy: IfNotPresent
+          command: [uvicorn, serving.app:app, --host, 0.0.0.0, --port, "8000", --no-access-log]
+          env:
+            - {name: REDIS_HOST, value: redis}
+            - {name: MODEL_DIR, value: /model}
+          ports: [{containerPort: 8000}]
+          volumeMounts: [{name: model, mountPath: /model, readOnly: true}]
+          readinessProbe: {httpGet: {path: /health, port: 8000}, periodSeconds: 3, timeoutSeconds: 3}
+          livenessProbe: {httpGet: {path: /health, port: 8000}, initialDelaySeconds: 30, periodSeconds: 15, timeoutSeconds: 5}
+          resources: {requests: {cpu: 250m, memory: 300Mi}, limits: {memory: 700Mi}}
+      volumes:
+        - name: model
+          configMap: {name: ctr-model}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: scorer, namespace: adclick}
+spec:
+  clusterIP: None  # headless: the gateway sees each pod and balances itself
+  selector: {app: scorer}
+  ports: [{port: 8000}]

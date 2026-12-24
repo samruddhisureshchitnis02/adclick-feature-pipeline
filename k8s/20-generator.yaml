@@ -1,0 +1,21 @@
+# Sends events for one minute at a reduced rate, then completes.
+apiVersion: batch/v1
+kind: Job
+metadata: {name: event-generator, namespace: adclick}
+spec:
+  backoffLimit: 2
+  template:
+    metadata: {labels: {app: event-generator}}
+    spec:
+      restartPolicy: Never
+      securityContext: {runAsNonRoot: true, runAsUser: 10001}
+      containers:
+        - name: generator
+          image: adclick-app:local
+          imagePullPolicy: IfNotPresent
+          command: [python, -m, pipeline.generate_live, --seconds, "60", --rate, "500"]
+          env:
+            - {name: KAFKA_BOOTSTRAP, value: "kafka:9092"}
+            - {name: DATA_DIR, value: /tmp/data}
+            - {name: RESULTS_DIR, value: /tmp/results}
+          resources: {requests: {cpu: 250m, memory: 200Mi}, limits: {memory: 600Mi}}

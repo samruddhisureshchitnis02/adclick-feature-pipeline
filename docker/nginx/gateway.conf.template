@@ -1,0 +1,29 @@
+# Load balancer in front of the scorers. Used by Docker Compose and Kubernetes.
+# It picks a scorer for every request, not for every connection, so clients
+# that keep their connection open cannot all end up on the same scorer.
+# ${...} values are filled in by the nginx image when it starts.
+resolver ${NGINX_LOCAL_RESOLVERS} valid=2s;
+
+upstream scorers {
+  zone scorers 256k;
+  least_conn;
+  # The name covers every scorer. "resolve" keeps looking, so a scorer that is
+  # replaced and gets a new address is picked up without a restart.
+  server ${SCORER_HOST}:8000 resolve max_fails=1 fail_timeout=2s;
+  keepalive 64;
+}
+
+server {
+  listen 8080;
+  access_log off;
+  keepalive_requests 1000000;
+  location / {
+    proxy_pass http://scorers;
+    proxy_http_version 1.1;
+    proxy_set_header Connection "";
+    proxy_connect_timeout 500ms;
+    proxy_read_timeout 5s;
+    # Scoring changes nothing, so a failed request may be sent to the other scorer.
+    proxy_next_upstream error timeout non_idempotent;
+  }
+}

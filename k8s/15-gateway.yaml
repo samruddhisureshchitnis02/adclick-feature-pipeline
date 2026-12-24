@@ -1,0 +1,30 @@
+# nginx load balancer. Its config is the ConfigMap "gateway-conf", made from
+# docker/nginx/gateway.conf.template (see scripts/k8s_smoke.sh).
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: gateway, namespace: adclick}
+spec:
+  selector: {matchLabels: {app: gateway}}
+  template:
+    metadata: {labels: {app: gateway}}
+    spec:
+      containers:
+        - name: nginx
+          image: nginx:1.27-alpine
+          env:
+            - {name: NGINX_ENTRYPOINT_LOCAL_RESOLVERS, value: "1"}
+            - {name: SCORER_HOST, value: scorer.adclick.svc.cluster.local}
+          ports: [{containerPort: 8080}]
+          volumeMounts: [{name: conf, mountPath: /etc/nginx/templates, readOnly: true}]
+          readinessProbe: {httpGet: {path: /health, port: 8080}, periodSeconds: 3, timeoutSeconds: 3}
+          resources: {requests: {cpu: 50m, memory: 32Mi}, limits: {memory: 128Mi}}
+      volumes:
+        - name: conf
+          configMap: {name: gateway-conf}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: gateway, namespace: adclick}
+spec:
+  selector: {app: gateway}
+  ports: [{port: 8080}]
