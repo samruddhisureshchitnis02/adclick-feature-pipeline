@@ -1,0 +1,7 @@
+.git
+results
+artifacts
+data
+.bin
+**/__pycache__
+results-*
